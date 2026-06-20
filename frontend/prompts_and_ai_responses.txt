@@ -1,0 +1,7 @@
+Prompts used to scaffold the frontend and AI outputs should be pasted here.
+
+Example prompt:
+"Generate a Vite + React scaffold for a demo expertise discovery frontend with pages: Home, Experts, ExpertProfile, KnowledgeFeed, Admin, Login. Include seeded data, basic styles, and README with run instructions."
+
+AI responses and corrections:
+<paste AI responses and revisions here>

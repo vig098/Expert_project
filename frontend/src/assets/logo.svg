@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 30" width="120" height="30">
+    <rect width="120" height="30" rx="6" fill="#0b69ff" />
+    <g fill="#fff" font-family="Segoe UI, Roboto, Arial" font-size="12">
+        <text x="12" y="19" font-weight="700">EXPERTISE</text>
+        <text x="78" y="19" fill="#dbeafe" font-weight="600">PLATFORM</text>
+    </g>
+</svg>
